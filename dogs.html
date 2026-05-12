@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>INST377 - Assignment 2</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/annyang/2.6.1/annyang.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  </head>
+  <body>
+    <nav class="top-bar">
+      <div class="site-name">INST377 - Activities</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="stocks.html">Stocks</a></li>
+        <li><a href="dogs.html">Dogs</a></li>
+      </ul>
+    </nav>
+
+    <main class="main-area">
+      <section class="white-box">
+        <h1>Dogs!🐶</h1>
+        <div class="swiper dogSwiper">
+          <div class="swiper-wrapper" id="dogSlides"></div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </section>
+
+      <section class="white-box">
+        <h2>Dog Breed Buttons</h2>
+        <div class="dog-controls">
+          <button
+            class="fun-button small-button blue-button"
+            onclick="previousBreedPage()"
+          >
+            Previous 10
+          </button>
+          <span id="breedPageStatus" class="dog-page-text"
+            >Loading breeds...</span
+          >
+          <button class="fun-button small-button blue-button" onclick="nextBreedPage()">
+            Next 10
+          </button>
+        </div>
+        <div id="breedButtons" class="dog-button-area">Loading breeds...</div>
+        <div id="breedInfo"></div>
+      </section>
+    </main>
+
+    <section class="voice-box">
+      <h2>Voice Commands</h2>
+      <p>
+        Try saying: <strong>Hello</strong>,
+        <strong>Change the color to "color"</strong>,
+        <strong>Navigate to "page"</strong>, or
+        <strong>Load Dog Breed Golden Retriever</strong>.
+      </p>
+      <div class="button-area voice-buttons">
+        <button class="fun-button small-button" onclick="turnOnAudio()">
+          Turn On Audio
+        </button>
+        <button class="fun-button small-button red-button" onclick="turnOffAudio()">
+          Turn Off Audio
+        </button>
+      </div>
+      <p id="audioStatus">Audio is ready when you turn it on.</p>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+      loadDogPictures();
+      loadDogBreeds();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>INST377 - Assignment 2</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/annyang/2.6.1/annyang.min.js"></script>
+  </head>
+  <body>
+    <nav class="top-bar">
+      <div class="site-name">INST377 - Activities</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="stocks.html">Stocks</a></li>
+        <li><a href="dogs.html">Dogs</a></li>
+      </ul>
+    </nav>
+
+    <main class="main-area home-area">
+      <section class="intro-box white-box">
+        <h1>There are some different activities we can try!</h1>
+        <div class="button-area">
+          <button class="fun-button" onclick="location.href = 'stocks.html'">
+            Stocks
+          </button>
+          <button
+            class="fun-button blue-button"
+            onclick="location.href = 'dogs.html'"
+          >
+            Dogs
+          </button>
+        </div>
+      </section>
+
+      <section class="white-box quote-box">
+        <h2>Random Quote</h2>
+        <p id="quoteText">Loading quote...</p>
+        <p id="quoteAuthor" class="quote-person"></p>
+      </section>
+    </main>
+
+    <section class="voice-box">
+      <h2>In this website there are voice commands!</h2>
+      <p>
+        Try saying: <strong>Hello</strong>,
+        <strong>Change the color to (your color of choice)</strong>, or
+        <strong>Navigate to "page"</strong>.
+      </p>
+      <div class="button-area voice-buttons">
+        <button class="fun-button small-button" onclick="turnOnAudio()">
+          Turn On Audio
+        </button>
+        <button class="fun-button small-button red-button" onclick="turnOffAudio()">
+          Turn Off Audio
+        </button>
+      </div>
+      <p id="audioStatus">Audio is ready when you turn it on.</p>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+      loadQuote();
+    </script>
+  </body>
+</html>
